@@ -36,7 +36,7 @@ export const technologyFocus = [
 export const ventures: Venture[] = [
   {
     id: 'velcura', number: '01', name: 'VelCura Health', role: 'Founder & CEO', type: 'Healthcare technology',
-    intro: 'An early-stage healthcare technology venture exploring connected patient intake and clinic workflows, with AI-assisted information organization for clinician review.',
+    intro: 'VelCura Health is an early-stage healthcare technology company developing VelCura Digital Clinic for individuals and VelCura Clinic Intelligence for healthcare providers. AI may help organise health information for review; clinical decisions remain with qualified healthcare professionals. Both product directions are in development.',
     detail: 'Founded October 2025 · No paying customers or live clinical deployments to date.',
     tags: ['Patient experience', 'Clinical workflows', 'AI-assisted'], mark: 'V', url: 'https://velcura-health-ywh0rwh.gamma.site', status: 'PRODUCT CONCEPTS · IN DEVELOPMENT',
     productDirections: [
